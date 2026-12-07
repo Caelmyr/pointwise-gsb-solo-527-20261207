@@ -1,0 +1,50 @@
+{
+  "version": "pairing-desk-1",
+  "state": {
+    "id": "PD-527E1A01",
+    "pairs": [
+      [
+        0,
+        1
+      ]
+    ],
+    "plan": null,
+    "seal": null,
+    "receiver": null,
+    "history": [],
+    "actions": [
+      {
+        "type": "set-profile",
+        "profile": "tie"
+      },
+      {
+        "type": "lock",
+        "left": 0,
+        "right": 1
+      }
+    ],
+    "profile": "tie",
+    "metric": "weak",
+    "registration": {
+      "id": "tie-r0-cb-grade3",
+      "title": "Registered Tie profile · R0 ties C and B at grade 3",
+      "note": "R0 keeps D > A, then C = B shared at third grade, then E at fifth grade.",
+      "groups": [
+        {
+          "side": "Right",
+          "card": 0,
+          "grade": 3,
+          "members": [
+            2,
+            1
+          ],
+          "names": [
+            "C",
+            "B"
+          ]
+        }
+      ]
+    }
+  },
+  "checksum": "e5350250"
+}

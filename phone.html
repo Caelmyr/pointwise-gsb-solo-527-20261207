@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>Pairing Phone · 独立手机续台</title><link rel="stylesheet" href="desk.css"><link rel="stylesheet" href="phone.css"><script type="module" src="src/phone.mjs"></script></head>
+<body class="phone-body">
+<header class="phone-header"><div><h1>Pairing Phone · 独立手机续台</h1><p id="phone-mode">Loading handoff…</p></div></header>
+<main class="phone-main">
+  <section class="phone-card">
+    <div class="phone-load"><label class="file">打开保存的工件/台票 JSON<input type="file" id="phone-open" accept="application/json,.json"></label><button id="phone-reload" type="button">重读浏览器交接</button></div>
+    <output id="phone-msg" role="status"></output>
+    <p id="phone-empty" class="phone-empty">还没有交接档：请在主页点“送到独立手机续”或“Save 5 left reads … 开全新手机页”，也可直接打开保存的 JSON。</p>
+  </section>
+  <section id="board-view" class="phone-card" hidden></section>
+  <section id="desk-view" class="phone-card" hidden></section>
+</main></body></html>

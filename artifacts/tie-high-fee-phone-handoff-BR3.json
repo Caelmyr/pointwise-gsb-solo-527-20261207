@@ -1,0 +1,717 @@
+{
+  "version": "pairing-desk-1",
+  "state": {
+    "id": "PD-527E1A01",
+    "pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "plan": {
+      "moves": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "arrangement": [
+        1,
+        3,
+        0,
+        4,
+        2
+      ],
+      "fee": 15,
+      "weakCount": 0,
+      "strongCount": 1,
+      "blockCount": 0,
+      "report": {
+        "criterion": "weak",
+        "comparisons": [
+          {
+            "left": 0,
+            "right": 0,
+            "partners": [
+              1,
+              2
+            ],
+            "leftOrder": {
+              "current": 3,
+              "proposed": 4,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 3,
+              "proposed": 2,
+              "tied": false,
+              "strict": true
+            },
+            "leftStrict": false,
+            "rightStrict": true,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 0,
+            "right": 2,
+            "partners": [
+              1,
+              4
+            ],
+            "leftOrder": {
+              "current": 3,
+              "proposed": 5,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 5,
+              "proposed": 2,
+              "tied": false,
+              "strict": true
+            },
+            "leftStrict": false,
+            "rightStrict": true,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 0,
+            "right": 3,
+            "partners": [
+              1,
+              1
+            ],
+            "leftOrder": {
+              "current": 3,
+              "proposed": 2,
+              "tied": false,
+              "strict": true
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 3,
+              "tied": false,
+              "strict": false
+            },
+            "leftStrict": true,
+            "rightStrict": false,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 0,
+            "right": 4,
+            "partners": [
+              1,
+              3
+            ],
+            "leftOrder": {
+              "current": 3,
+              "proposed": 1,
+              "tied": false,
+              "strict": true
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 3,
+              "tied": false,
+              "strict": false
+            },
+            "leftStrict": true,
+            "rightStrict": false,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 1,
+            "right": 0,
+            "partners": [
+              3,
+              2
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 1,
+              "tied": false,
+              "strict": true
+            },
+            "rightOrder": {
+              "current": 3,
+              "proposed": 3,
+              "tied": true,
+              "strict": false
+            },
+            "leftStrict": true,
+            "rightStrict": false,
+            "leftTied": false,
+            "rightTied": true,
+            "weak": false,
+            "strong": true,
+            "status": "Clear"
+          },
+          {
+            "left": 1,
+            "right": 1,
+            "partners": [
+              3,
+              0
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 3,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 4,
+              "proposed": 2,
+              "tied": false,
+              "strict": true
+            },
+            "leftStrict": false,
+            "rightStrict": true,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "partners": [
+              3,
+              4
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 4,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 5,
+              "proposed": 3,
+              "tied": false,
+              "strict": true
+            },
+            "leftStrict": false,
+            "rightStrict": true,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 1,
+            "right": 4,
+            "partners": [
+              3,
+              3
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 5,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 5,
+              "tied": false,
+              "strict": false
+            },
+            "leftStrict": false,
+            "rightStrict": false,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 2,
+            "right": 1,
+            "partners": [
+              0,
+              0
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 3,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 4,
+              "proposed": 1,
+              "tied": false,
+              "strict": true
+            },
+            "leftStrict": false,
+            "rightStrict": true,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 2,
+            "right": 2,
+            "partners": [
+              0,
+              4
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 5,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 5,
+              "proposed": 4,
+              "tied": false,
+              "strict": true
+            },
+            "leftStrict": false,
+            "rightStrict": true,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "partners": [
+              0,
+              1
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 2,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 4,
+              "tied": false,
+              "strict": false
+            },
+            "leftStrict": false,
+            "rightStrict": false,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 2,
+            "right": 4,
+            "partners": [
+              0,
+              3
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 4,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 2,
+              "tied": false,
+              "strict": false
+            },
+            "leftStrict": false,
+            "rightStrict": false,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 3,
+            "right": 0,
+            "partners": [
+              4,
+              2
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 4,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 3,
+              "proposed": 1,
+              "tied": false,
+              "strict": true
+            },
+            "leftStrict": false,
+            "rightStrict": true,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 3,
+            "right": 1,
+            "partners": [
+              4,
+              0
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 2,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 4,
+              "proposed": 3,
+              "tied": false,
+              "strict": true
+            },
+            "leftStrict": false,
+            "rightStrict": true,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 3,
+            "right": 2,
+            "partners": [
+              4,
+              4
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 3,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 5,
+              "proposed": 1,
+              "tied": false,
+              "strict": true
+            },
+            "leftStrict": false,
+            "rightStrict": true,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 3,
+            "right": 3,
+            "partners": [
+              4,
+              1
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 5,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 2,
+              "tied": false,
+              "strict": false
+            },
+            "leftStrict": false,
+            "rightStrict": false,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 4,
+            "right": 0,
+            "partners": [
+              2,
+              2
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 5,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 3,
+              "proposed": 5,
+              "tied": false,
+              "strict": false
+            },
+            "leftStrict": false,
+            "rightStrict": false,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 4,
+            "right": 1,
+            "partners": [
+              2,
+              0
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 3,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 4,
+              "proposed": 5,
+              "tied": false,
+              "strict": false
+            },
+            "leftStrict": false,
+            "rightStrict": false,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 4,
+            "right": 3,
+            "partners": [
+              2,
+              1
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 4,
+              "tied": false,
+              "strict": false
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 5,
+              "tied": false,
+              "strict": false
+            },
+            "leftStrict": false,
+            "rightStrict": false,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          },
+          {
+            "left": 4,
+            "right": 4,
+            "partners": [
+              2,
+              3
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 1,
+              "tied": false,
+              "strict": true
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 4,
+              "tied": false,
+              "strict": false
+            },
+            "leftStrict": true,
+            "rightStrict": false,
+            "leftTied": false,
+            "rightTied": false,
+            "weak": false,
+            "strong": false,
+            "status": "Clear"
+          }
+        ],
+        "blocks": [],
+        "weakBlocks": [],
+        "strongBlocks": [
+          {
+            "left": 1,
+            "right": 0,
+            "partners": [
+              3,
+              2
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 1,
+              "tied": false,
+              "strict": true
+            },
+            "rightOrder": {
+              "current": 3,
+              "proposed": 3,
+              "tied": true,
+              "strict": false
+            },
+            "leftStrict": true,
+            "rightStrict": false,
+            "leftTied": false,
+            "rightTied": true,
+            "weak": false,
+            "strong": true,
+            "status": "Clear"
+          }
+        ],
+        "unknown": [],
+        "blockCount": 0,
+        "weakCount": 0,
+        "strongCount": 1
+      },
+      "start": 1,
+      "maxFee": 15,
+      "maxBlocks": 5
+    },
+    "seal": null,
+    "receiver": null,
+    "history": [],
+    "actions": [
+      {
+        "type": "set-profile",
+        "profile": "tie"
+      },
+      {
+        "type": "lock",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "type": "adopt",
+        "moves": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "maxFee": 15,
+        "maxBlocks": 5
+      },
+      {
+        "type": "lock",
+        "left": 1,
+        "right": 3
+      }
+    ],
+    "profile": "tie",
+    "metric": "weak",
+    "registration": {
+      "id": "tie-r0-cb-grade3",
+      "title": "Registered Tie profile · R0 ties C and B at grade 3",
+      "note": "R0 keeps D > A, then C = B shared at third grade, then E at fifth grade.",
+      "groups": [
+        {
+          "side": "Right",
+          "card": 0,
+          "grade": 3,
+          "members": [
+            2,
+            1
+          ],
+          "names": [
+            "C",
+            "B"
+          ]
+        }
+      ]
+    }
+  },
+  "checksum": "51fecf83"
+}

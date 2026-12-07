@@ -1,0 +1,479 @@
+{
+  "version": "pairing-desk-1",
+  "state": {
+    "id": "PD-527B5272",
+    "pairs": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "plan": null,
+    "seal": {
+      "source": "PD-527B5272",
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "result": {
+        "arrangement": [
+          3,
+          0,
+          1,
+          4,
+          2
+        ],
+        "fee": 23,
+        "histogram": {
+          "left": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "right": [
+            1,
+            1,
+            3,
+            4,
+            5
+          ]
+        },
+        "blocks": [
+          {
+            "left": 2,
+            "right": 0,
+            "partners": [
+              1,
+              1
+            ],
+            "leftOrder": {
+              "current": 3,
+              "proposed": 1
+            },
+            "rightOrder": {
+              "current": 4,
+              "proposed": 3
+            },
+            "status": "Blocking"
+          }
+        ],
+        "comparisons": [
+          {
+            "left": 0,
+            "right": 0,
+            "partners": [
+              3,
+              1
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 4
+            },
+            "rightOrder": {
+              "current": 4,
+              "proposed": 2
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 0,
+            "right": 1,
+            "partners": [
+              3,
+              2
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 3
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 4
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 0,
+            "right": 2,
+            "partners": [
+              3,
+              4
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 5
+            },
+            "rightOrder": {
+              "current": 5,
+              "proposed": 2
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 0,
+            "right": 4,
+            "partners": [
+              3,
+              3
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 1
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 3
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 1,
+            "right": 1,
+            "partners": [
+              0,
+              2
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 3
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 2
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 1,
+            "right": 2,
+            "partners": [
+              0,
+              4
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 4
+            },
+            "rightOrder": {
+              "current": 5,
+              "proposed": 3
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 1,
+            "right": 3,
+            "partners": [
+              0,
+              0
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 2
+            },
+            "rightOrder": {
+              "current": 3,
+              "proposed": 1
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 1,
+            "right": 4,
+            "partners": [
+              0,
+              3
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 5
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 5
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 2,
+            "right": 0,
+            "partners": [
+              1,
+              1
+            ],
+            "leftOrder": {
+              "current": 3,
+              "proposed": 1
+            },
+            "rightOrder": {
+              "current": 4,
+              "proposed": 3
+            },
+            "status": "Blocking"
+          },
+          {
+            "left": 2,
+            "right": 2,
+            "partners": [
+              1,
+              4
+            ],
+            "leftOrder": {
+              "current": 3,
+              "proposed": 5
+            },
+            "rightOrder": {
+              "current": 5,
+              "proposed": 4
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "partners": [
+              1,
+              0
+            ],
+            "leftOrder": {
+              "current": 3,
+              "proposed": 2
+            },
+            "rightOrder": {
+              "current": 3,
+              "proposed": 4
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 2,
+            "right": 4,
+            "partners": [
+              1,
+              3
+            ],
+            "leftOrder": {
+              "current": 3,
+              "proposed": 4
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 2
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 3,
+            "right": 0,
+            "partners": [
+              4,
+              1
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 4
+            },
+            "rightOrder": {
+              "current": 4,
+              "proposed": 1
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 3,
+            "right": 1,
+            "partners": [
+              4,
+              2
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 2
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 3
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 3,
+            "right": 2,
+            "partners": [
+              4,
+              4
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 3
+            },
+            "rightOrder": {
+              "current": 5,
+              "proposed": 1
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 3,
+            "right": 3,
+            "partners": [
+              4,
+              0
+            ],
+            "leftOrder": {
+              "current": 1,
+              "proposed": 5
+            },
+            "rightOrder": {
+              "current": 3,
+              "proposed": 2
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 4,
+            "right": 0,
+            "partners": [
+              2,
+              1
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 5
+            },
+            "rightOrder": {
+              "current": 4,
+              "proposed": 5
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 4,
+            "right": 1,
+            "partners": [
+              2,
+              2
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 3
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 5
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 4,
+            "right": 3,
+            "partners": [
+              2,
+              0
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 4
+            },
+            "rightOrder": {
+              "current": 3,
+              "proposed": 5
+            },
+            "status": "Clear"
+          },
+          {
+            "left": 4,
+            "right": 4,
+            "partners": [
+              2,
+              3
+            ],
+            "leftOrder": {
+              "current": 2,
+              "proposed": 1
+            },
+            "rightOrder": {
+              "current": 1,
+              "proposed": 4
+            },
+            "status": "Clear"
+          }
+        ],
+        "blockCount": 1
+      },
+      "profile": "strict"
+    },
+    "receiver": null,
+    "history": [],
+    "actions": [
+      {
+        "type": "lock",
+        "left": 0,
+        "right": 3
+      },
+      {
+        "type": "lock",
+        "left": 1,
+        "right": 0
+      },
+      {
+        "type": "lock",
+        "left": 2,
+        "right": 1
+      },
+      {
+        "type": "lock",
+        "left": 3,
+        "right": 4
+      },
+      {
+        "type": "lock",
+        "left": 4,
+        "right": 2
+      },
+      {
+        "type": "seal"
+      }
+    ],
+    "profile": "strict",
+    "metric": "weak",
+    "registration": null
+  },
+  "checksum": "80c8674d"
+}
